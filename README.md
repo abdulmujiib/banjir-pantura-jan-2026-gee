@@ -1,1 +1,1 @@
-![Uploading {DE2A38B7-5752-4ECD-8359-C50EE64FBAD1}.png…]()
+![Deskripsi Gambar](Screenshot (149).png)
